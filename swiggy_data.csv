@@ -1,0 +1,21 @@
+restaurant_name,city,rating,cost_for_two,cuisine
+Burger King,Mumbai,4.3,500.0,Fast Food
+Domino's Pizza,Pune,4.2,600.0,Pizzas
+McDonald's,Mumbai,4.1,450.0,Burgers
+Behrouz Biryani,Pune,4.4,550.0,Biryani
+The Good Bowl,Bangalore,4.2,400.0,Indian
+KFC,Mumbai,4.0,550.0,Fast Food
+Pizza Hut,Delhi,4.1,600.0,Pizzas
+Subway,Bangalore,4.3,450.0,Healthy Food
+Biryani Blues,Delhi,4.5,500.0,Biryani
+Wow! Momo,Pune,4.0,350.0,Chinese
+Cafe Coffee Day,Mumbai,3.9,400.0,Cafe
+Haldiram's,Delhi,4.4,450.0,North Indian
+Barbeque Nation,Bangalore,4.5,900.0,North Indian
+Faasos,Pune,4.1,350.0,Fast Food
+Momo King,Delhi,,300.0,Chinese
+Spice Hub,Mumbai,4.0,,Indian
+Burger King,Mumbai,4.3,500.0,Fast Food
+Sagar Ratna,Delhi,4.2,500.0,South Indian
+Dosa Plaza,Bangalore,4.3,400.0,South Indian
+Punjabi Tadka,Pune,4.0,450.0,North Indian
